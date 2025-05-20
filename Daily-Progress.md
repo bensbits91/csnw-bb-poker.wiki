@@ -8,25 +8,25 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 
 ## Daily Journal
 
-### Friday
+### Friday 5/16
 - Implemented core game logic and basic UI.
 - Enabled the ability to play games.
 - Wrote Jest unit tests for utility functions.
 
-### Saturday
+### Saturday 5/17
 - Added more features and custom hooks.
 - Implemented a theme switcher and created a color palette.
 - Cleaned up Tailwind CSS and applied basic styling.
 - Used Testing Library and Jest for testing hooks and components.
 
-### Sunday
+### Sunday 5/18
 - Enhanced styling and integrated Lottie animations.
 - Wrote additional unit tests.
 - Enabled editing of player names.
 - Persisted theme and player names to local storage.
 - Made the app responsive (RWD).
 
-### Monday
+### Monday 5/19
 - Added JSDoc documentation to files.
 - Introduced a player context and provider to share player name state/storage across components.
 - Added `uuid` for player IDs to address lint warnings against using array indices as keys.
@@ -34,14 +34,14 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - Improved error handling and added error boundaries.
 - Extended the Tailwind theme and cleaned up CSS.
 
-### Tuesday
+### Tuesday 5/20
 - Finished polishing the game's style/theme.
 - Finalized the README content.
 - Created this wiki by organizing and polishing notes kept during the project.
 
 ## Detailed Commit History
 
-## May 16, 2025
+## Friday 5/16
 - `809ec10` | **Initial commit**
 - `3d4a92c` | Move README to root
 - `cfacb85` | Basic UI for cards and hands; initialize deck and replace cards working
@@ -57,7 +57,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `d6bfbe0` | Fix duplicate cards after initial deal
 - `dad89f2` | Merge pull request #2 from `bensbits91/winner-winner`
 
-## May 17, 2025
+## Saturday 5/17
 - `9afc8a4` | Show back of replaced cards until final
 - `a3b009b` | Better style for Unicode cards; basic RWD
 - `c11a64c` | Install Radix toolbar; add `GameToolbar` and `HandToolbar`; cleanup
@@ -71,7 +71,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `c46c572` | Merge pull request #4 from `bensbits91/separation`
 - `94250e8` | Add theme context; basic light and dark mode
 
-## May 18, 2025
+## Sunday 5/18
 - `78b84d2` | Improve style and theme
 - `e7073c5` | Add winner Lottie; improve hand style
 - `7a51e58` | Add `Heading` component; basic RWD for phone and laptop+
@@ -84,7 +84,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `5c151f8` | Add input to edit player name; persist player names in local storage
 - `b9aa683` | Merge pull request #7 from `bensbits91/persist`
 
-## May 19, 2025
+## Monday 5/19
 - `0d35b3f` | More ESLint rules; fix new errors; update README
 - `a9a7dde` | JSDoc for components
 - `2f02e4a` | JSDoc for hooks and utils
@@ -106,7 +106,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `bd73ec6` | Extend Tailwind theme to use custom vars directly in JSX; cleanup `index.css`
 - `309e119` | Merge pull request #11 from `bensbits91/polish`
 
-## May 20, 2025
+## Tuesday 5/20
 - `2109b22` | Add Cypress and write E2E tests
 - `8d384bc` | Merge pull request #12 from `bensbits91/e2e`
 - `911c4d6` | Improve tablet layout; add card hover tilt
