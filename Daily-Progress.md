@@ -4,27 +4,27 @@ To get a feel for the steps I used to build the app, review the [closed pull req
 
 For a detailed history, review my [commit history](https://github.com/bensbits91/csnw-bb-poker/commits/main/)
 
-# Daily Journal
+## Daily Journal
 
-## Friday
+### Friday
 - Implemented core game logic and basic UI.
 - Enabled the ability to play games.
 - Wrote Jest unit tests for utility functions.
 
-## Saturday
+### Saturday
 - Added more features and custom hooks.
 - Implemented a theme switcher and created a color palette.
 - Cleaned up Tailwind CSS and applied basic styling.
 - Used Testing Library and Jest for testing hooks and components.
 
-## Sunday
+### Sunday
 - Enhanced styling and integrated Lottie animations.
 - Wrote additional unit tests.
 - Enabled editing of player names.
 - Persisted theme and player names to local storage.
 - Made the app responsive (RWD).
 
-## Monday
+### Monday
 - Added JSDoc documentation to files.
 - Introduced a player context and provider to share player name state/storage across components.
 - Added `uuid` for player IDs to address lint warnings against using array indices as keys.
@@ -32,7 +32,7 @@ For a detailed history, review my [commit history](https://github.com/bensbits91
 - Improved error handling and added error boundaries.
 - Extended the Tailwind theme and cleaned up CSS.
 
-## Tuesday
+### Tuesday
 - Finished polishing the game's style/theme.
 - Finalized the README content.
 - Created this wiki by organizing and polishing notes kept during the project.
