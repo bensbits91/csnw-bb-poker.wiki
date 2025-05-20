@@ -1,0 +1,22 @@
+how I coded the hand ranking logic
+- started by thinking through the logic
+	- flush seems easy, high card tiebreaker
+	- straight is fairly easy, detect 5 sequential card ranks, high card tiebreaker
+	- straight flush is just a combo of those two ^^
+	- royal flush is straight flush with high card of Ace (rank 14 because Aces are always high in this game)
+	- need an array of unique ranks with counts to detect x of a kind
+	- x of kind uses ^^ to find rank (key) where count (value) === x
+	- full house is just pair + 3 of a kind
+	- 4 of a kind is straight forward and can never be a tie (right?)
+	- (flush)
+	- (straight)
+	- 3 of a kind is straight forward and can never be a tie (right?)
+	- two pair == pair count === 2, needs tiebreaker
+	- a pair needs a tie breaker since two players can have the same ranked pair
+	- high card
+- googled for standards algorithms, absorbed some concepts
+- discussed each type of hand with Copilot
+	- mostly didn't like the suggestions
+- made an attempt to simplify and make readable
+	- for example, gpt barfed out functions for determining if we had a specific kind of hand, and then more functions for how to determine tie-breaking ranks if a hand type was detected
+		- I simplified to one a utility map function that creates a count of each rank and functions to get the rank directly from the map
