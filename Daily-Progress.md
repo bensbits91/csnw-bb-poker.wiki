@@ -4,6 +4,8 @@ To get a feel for the steps I used to build the app, review the [closed pull req
 
 For a detailed history, review my [commit history](https://github.com/bensbits91/csnw-bb-poker/commits/main/)
 
+View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse)
+
 ## Daily Journal
 
 ### Friday
