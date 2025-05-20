@@ -41,7 +41,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 
 ## Detailed Commit History
 
-## Friday 5/16
+### Friday 5/16
 - `809ec10` | **Initial commit**
 - `3d4a92c` | Move README to root
 - `cfacb85` | Basic UI for cards and hands; initialize deck and replace cards working
@@ -57,7 +57,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `d6bfbe0` | Fix duplicate cards after initial deal
 - `dad89f2` | Merge pull request #2 from `bensbits91/winner-winner`
 
-## Saturday 5/17
+### Saturday 5/17
 - `9afc8a4` | Show back of replaced cards until final
 - `a3b009b` | Better style for Unicode cards; basic RWD
 - `c11a64c` | Install Radix toolbar; add `GameToolbar` and `HandToolbar`; cleanup
@@ -71,7 +71,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `c46c572` | Merge pull request #4 from `bensbits91/separation`
 - `94250e8` | Add theme context; basic light and dark mode
 
-## Sunday 5/18
+### Sunday 5/18
 - `78b84d2` | Improve style and theme
 - `e7073c5` | Add winner Lottie; improve hand style
 - `7a51e58` | Add `Heading` component; basic RWD for phone and laptop+
@@ -84,7 +84,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `5c151f8` | Add input to edit player name; persist player names in local storage
 - `b9aa683` | Merge pull request #7 from `bensbits91/persist`
 
-## Monday 5/19
+### Monday 5/19
 - `0d35b3f` | More ESLint rules; fix new errors; update README
 - `a9a7dde` | JSDoc for components
 - `2f02e4a` | JSDoc for hooks and utils
@@ -106,7 +106,7 @@ View [more insights](https://github.com/bensbits91/csnw-bb-poker/pulse).
 - `bd73ec6` | Extend Tailwind theme to use custom vars directly in JSX; cleanup `index.css`
 - `309e119` | Merge pull request #11 from `bensbits91/polish`
 
-## Tuesday 5/20
+### Tuesday 5/20
 - `2109b22` | Add Cypress and write E2E tests
 - `8d384bc` | Merge pull request #12 from `bensbits91/e2e`
 - `911c4d6` | Improve tablet layout; add card hover tilt
