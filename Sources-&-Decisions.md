@@ -26,9 +26,6 @@
 - **Approach to Co-Authoring**:
   - Only co-author textual content or code that I could easily write myself.
   - Use co-authoring to save time and/or learn new techniques, never to skip coding or learning.
-  - Review and rewrite every character to ensure quality and alignment with best practices.
+  - Review and rewrite every character to make sure It's accurate, reflects my decisions and voice, and adheres best practices.
   - Confirm best practices and standards before implementing suggestions.
 
----
-
-This process ensured a balance between leveraging AI tools for efficiency and maintaining a hands-on approach to learning and development.
