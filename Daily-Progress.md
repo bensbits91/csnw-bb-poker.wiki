@@ -27,6 +27,6 @@
 - Extended the Tailwind theme and cleaned up CSS.
 
 ## Tuesday
-- Finalized style polishing.
-- Completed the README content.
+- Finished polishing the game's style/theme.
+- Finalized the README content.
 - Created this wiki by organizing and polishing notes kept during the project.
