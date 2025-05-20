@@ -1,8 +1,10 @@
-## Pull Request History
+## Pull Requests & Commit History
 
 To get a feel for the steps I used to build the app, review the [closed pull requests](https://github.com/bensbits91/csnw-bb-poker/pulls?q=is%3Apr+is%3Aclosed).
 
-# Development Timeline
+For a detailed history, review my [commit history](https://github.com/bensbits91/csnw-bb-poker/commits/main/)
+
+# Daily Journal
 
 ## Friday
 - Implemented core game logic and basic UI.
