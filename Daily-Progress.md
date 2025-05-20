@@ -1,3 +1,7 @@
+## Pull Request History
+
+To get a feel for the steps I used to build the app, review the [closed pull requests](https://github.com/bensbits91/csnw-bb-poker/pulls?q=is%3Apr+is%3Aclosed).
+
 # Development Timeline
 
 ## Friday
