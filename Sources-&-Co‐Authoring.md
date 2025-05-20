@@ -1,22 +1,34 @@
-- googled and absorbed: 
-	- `build simple poker react.js` 
-	- `digital 5 card draw poker concepts algorithms data`
-- chatted with Copilot (using ChatGPT) about building a poker app
-- cross-referenced my findings between google results and Copilot chat to gain a mental model and begin architecting
+# Development Process
 
-drafted my stack without feedback, then asked Copilot for feedback; discussed some alternatives and pros and cons before dialing in on final stack
+## Research and Planning
 
-googled some advanced rules (e.g. can you replace all 5 cards in single-draw?)
+- **Google Searches**:
+  - Researched concepts and algorithms for building a poker app:
+    - `build simple poker react.js`
+    - `digital 5 card draw poker concepts algorithms data`
+  - Cross-referenced findings from Google with insights from Copilot (using ChatGPT) to develop a mental model and begin architecting the app.
+  - Looked up advanced poker rules (e.g., "Can you replace all 5 cards in single-draw?") to ensure accuracy.
 
+- **Stack Selection**:
+  - Drafted the initial tech stack independently.
+  - Asked Copilot for feedback on the stack, discussing alternatives, pros, and cons before finalizing the stack.
 
-co-authored with copilot:
-- unit tests
-- jsdoc
-- error handling
-- readme
+---
 
-When co-authoring with copilot, I:
-- only co-author textual content or code that I could easily write myself
-- only co-author to save time and/or to learn new things, never to skip coding or learning
-- review and rewrite every character
-- confirm best practices and standards before implementing
+## Co-Authoring with Copilot
+
+- **Collaborative Areas**:
+  - Co-authored the following with Copilot:
+    - Unit tests
+    - JSDoc comments
+    - README documentation
+
+- **Approach to Co-Authoring**:
+  - Only co-author textual content or code that I could easily write myself.
+  - Use co-authoring to save time and/or learn new techniques, never to skip coding or learning.
+  - Review and rewrite every character to ensure quality and alignment with best practices.
+  - Confirm best practices and standards before implementing suggestions.
+
+---
+
+This process ensured a balance between leveraging AI tools for efficiency and maintaining a hands-on approach to learning and development.
