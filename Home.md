@@ -4,4 +4,6 @@ CSNW Poker is a fun, single-player poker game built with React and TypeScript. I
 
 For detailed information about the app, including features, setup instructions, and future plans, check out the [README](https://github.com/bensbits91/csnw-bb-poker#readme).
 
+Play now at [benbrookspoker.app](https://benbrookspoker.app)
+
 Enjoy the game! ❤️
